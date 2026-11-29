@@ -2,7 +2,7 @@
 
 Origin/lab: **VinciCasa**  
 Target: **SuperEnalotto**  
-Run: 2026-11-28T18:49:15.252Z  
+Run: 2026-11-29T00:09:12.895Z  
 DOTs processed: **0**  
 DOTs remaining: **0**  
 Next DOT: **WAITING_FOR_NEW_DATA**
