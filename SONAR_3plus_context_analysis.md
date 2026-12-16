@@ -1,6 +1,6 @@
 # SONAR — 3+ context analysis
 
-Run: 2026-12-15T11:19:42.571Z
+Run: 2026-12-16T05:07:40.475Z
 Dataset draws: 2928; latest rolling window: 2700–2927 (228 draws); recent audit: 60 draws
 
 ## What this analysis asks
