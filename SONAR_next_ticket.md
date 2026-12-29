@@ -1,6 +1,6 @@
 # SONAR — next ticket candidate
 
-Generated: 2026-12-29T04:28:43.237Z
+Generated: 2026-12-29T12:59:36.216Z
 History through draw index 2927; source date: 01/10/2026
 Strategies contributing: 6/6
 
