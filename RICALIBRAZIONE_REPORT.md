@@ -1,4 +1,4 @@
-# Report di ricalibrazione automatica — 2026-12-02
+# Report di ricalibrazione automatica — 2027-01-01
 
 Estrazioni analizzate: 2934. Campione di test per il rank isolato: ultime 1200.
 
